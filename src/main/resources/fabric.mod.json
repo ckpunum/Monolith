@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "monolith-dlc",
+  "version": "1.0.0",
+  "name": "Monolith DLC",
+  "environment": "*",
+  "mixins": [
+    "monolith-dlc.mixins.json"
+  ]
+}

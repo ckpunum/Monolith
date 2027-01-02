@@ -1,0 +1,6 @@
+{
+  "required": false,
+  "package": "dev.monolith.dlc.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": []
+}
