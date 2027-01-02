@@ -3,8 +3,19 @@
   "id": "monolith-dlc",
   "version": "1.0.0",
   "name": "Monolith DLC",
-  "environment": "*",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.monolith.dlc.MonolithDLC"
+    ]
+  },
   "mixins": [
     "monolith-dlc.mixins.json"
-  ]
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
 }
