@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo_3d.png" alt="**Monolith DLC**" width="140" />
+<img src="assets/logo_3d.png" alt="Monolith DLC" width="140" />
 
 # Monolith
 
