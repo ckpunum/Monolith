@@ -1,6 +1,16 @@
 {
-  "required": false,
+  "required": true,
   "package": "dev.monolith.dlc.mixin",
-  "compatibilityLevel": "JAVA_17",
-  "client": []
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "client.KeyboardMixin",
+    "client.MinecraftClientMixin",
+    "entity.ClientPlayerEntityMixin",
+    "network.ClientConnectionMixin",
+    "render.InGameHudMixin",
+    "render.WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
